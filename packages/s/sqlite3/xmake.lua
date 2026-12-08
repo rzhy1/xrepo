@@ -19,7 +19,7 @@ package("sqlite3")
         end
     end})
 
-    add_versions("3.54.0+2026.100", "926ef8d3eab93fbf6e06011901273eec076b25594a4e1cdadd50c987f4f6d64e")
+    add_versions("3.55.0+2026.000", "1d9c4569215c99f8e8e1c4a8aa405a89105de45bb1ce010a6bfba9dfa74049e8")
 
     add_configs("explain_comments", { description = "Inserts comment text into the output of EXPLAIN.", default = true, type = "boolean"})
     add_configs("dbpage_vtab",      { description = "Enable the SQLITE_DBPAGE virtual table.", default = true, type = "boolean"})
